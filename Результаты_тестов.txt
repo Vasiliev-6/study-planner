@@ -1,0 +1,22 @@
+test_adjacent_windows (__main__.PlannerTests.test_adjacent_windows) ... ok
+test_csv_export (__main__.PlannerTests.test_csv_export) ... ok
+test_demos (__main__.PlannerTests.test_demos) ... ok
+test_dynamic_correction (__main__.PlannerTests.test_dynamic_correction) ... ok
+test_invalid_inputs (__main__.PlannerTests.test_invalid_inputs) ... ok
+test_nlp (__main__.PlannerTests.test_nlp) ... ok
+test_nlp_ambiguous_and_invalid (__main__.PlannerTests.test_nlp_ambiguous_and_invalid) ... ok
+test_nlp_minutes_precision (__main__.PlannerTests.test_nlp_minutes_precision) ... ok
+test_nlp_words_and_calendar (__main__.PlannerTests.test_nlp_words_and_calendar) ... ok
+test_optimal_against_brute_force (__main__.PlannerTests.test_optimal_against_brute_force) ... ok
+test_overlap (__main__.PlannerTests.test_overlap) ... ok
+test_project_validation (__main__.PlannerTests.test_project_validation) ... ok
+test_save_open (__main__.PlannerTests.test_save_open) ... ok
+test_split (__main__.PlannerTests.test_split) ... ok
+test_today_window_trim (__main__.PlannerTests.test_today_window_trim) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.052s
+
+OK
+cursor: #10253D 2 0
+UI smoke test passed: cursor configuration, NLP, validation, add/edit, rejection of overlapping windows, save/open, demo comparison, verification.
